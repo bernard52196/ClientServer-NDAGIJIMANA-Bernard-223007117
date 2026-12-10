@@ -125,7 +125,7 @@ export default function SignupPage() {
         </div>
 
         <form onSubmit={handleSignup}>
-          <div className="grid grid-cols-1 gap-x-5 gap-y-2 sm:grid-cols-2">
+          <div className="grid grid-cols-1 gap-x-6 gap-y-3 md:grid-cols-2">
           <div>
             <label htmlFor="fullName" style={labelStyle}>
               Full Name
