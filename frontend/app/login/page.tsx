@@ -1,4 +1,4 @@
-﻿
+
 "use client";
 
 import { useEffect, useState } from "react";
@@ -119,13 +119,13 @@ export default function LoginPage() {
     "w-full rounded-lg border-2 border-gray-300 bg-white px-4 py-2.5 text-base text-gray-900 placeholder:text-gray-500 outline-none transition focus:border-green-600 focus:ring-2 focus:ring-green-100";
 
   return (
-    <main className="min-h-screen flex items-center justify-center bg-gray-100 px-4 py-4">
-      <div className="w-full max-w-md rounded-2xl bg-white p-5 shadow-xl sm:p-6">
+    <main className="relative isolate flex min-h-screen items-center justify-center overflow-hidden bg-gradient-to-br from-green-50 via-white to-blue-50 px-4 py-4"><div className="pointer-events-none absolute inset-0 -z-10 bg-[url('/communitysave-hero.png')] bg-contain bg-center bg-no-repeat opacity-20" />
+      <div className="relative z-10 w-full max-w-md rounded-2xl border border-white/80 bg-white/95 p-5 shadow-2xl backdrop-blur-sm sm:p-6">
 
         {/* Branding */}
         <div className="mb-5 text-center">
           <div className="mx-auto mb-3 flex h-16 w-16 items-center justify-center rounded-full bg-green-100 text-3xl">
-            💰
+            &#128176;
           </div>
 
           <h1 className="text-3xl font-extrabold text-green-700">
@@ -157,11 +157,7 @@ export default function LoginPage() {
 
           <button
             type="button"
-            onClick={() => {
-              setMode("signup");
-              setErrorMessage("");
-              setSuccessMessage("");
-            }}
+            onClick={() => router.push("/signup")}
             className={`rounded-md py-2.5 font-semibold transition ${
               mode === "signup"
                 ? "bg-white text-green-700 shadow"
@@ -346,11 +342,7 @@ export default function LoginPage() {
               Don't have an account?{" "}
               <button
                 type="button"
-                onClick={() => {
-                  setMode("signup");
-                  setErrorMessage("");
-                  setSuccessMessage("");
-                }}
+                onClick={() => router.push("/signup")}
                 className="font-bold text-green-700 hover:underline"
               >
                 Sign Up
