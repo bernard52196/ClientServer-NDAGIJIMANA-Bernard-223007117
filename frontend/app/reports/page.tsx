@@ -1,5 +1,6 @@
 "use client";
 import StudentIdentification from "@/components/StudentIdentification";
+import Sidebar from "@/components/Sidebar";
 import CommunityLoading from "@/components/CommunityLoading";
 import { useCallback, useEffect, useState } from "react";
 import { apiGet } from "@/lib/api";
@@ -50,23 +51,9 @@ export default function ReportsPage() {
 
   return (
     <div className="min-h-screen dashboard-photo-bg text-slate-800 md:flex">
-      <aside className="w-full bg-slate-900 p-6 text-white md:min-h-screen md:w-64">
-        <h1 className="mb-2 text-2xl font-bold">CommunitySave</h1>
-        <p className="mb-8 text-sm text-slate-400">
-          Community Savings Manager
-        </p>
+      <Sidebar />
 
-        <nav className="space-y-3">
-          <a href="/" className="block px-4 py-3 text-slate-300">Dashboard</a>
-          <a href="/groups" className="block px-4 py-3 text-slate-300">Savings Groups</a>
-          <a href="/members" className="block px-4 py-3 text-slate-300">Members</a>
-          <a href="/savings" className="block px-4 py-3 text-slate-300">Savings</a>
-          <a href="/loans" className="block px-4 py-3 text-slate-300">Loans</a>
-          <a href="/reports" className="block rounded-lg bg-emerald-600 px-4 py-3">Reports</a>
-        </nav>
-      </aside>
-
-      <main className="flex-1 p-6 md:p-10">
+      <main className="flex-1 p-6 pb-28 md:ml-64 md:p-10 md:pb-28">
         
         <div className="mb-8">
           <h2 className="text-3xl font-bold">Reports & Analytics</h2>

@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useEffect, useState } from "react";
 import { supabase } from "../../lib/supabase";
@@ -89,7 +89,7 @@ export default function SignupPage() {
   const fieldStyle: React.CSSProperties = {
     display: "block",
     width: "100%",
-    height: "48px",
+    height: "42px",
     padding: "0 14px",
     marginTop: "8px",
     border: "1px solid #cbd5e1",
@@ -103,16 +103,16 @@ export default function SignupPage() {
 
   const labelStyle: React.CSSProperties = {
     display: "block",
-    marginTop: "20px",
+    marginTop: "12px",
     color: "#1e293b",
     fontSize: "14px",
     fontWeight: 600,
   };
 
   return (
-    <main className="flex min-h-screen items-center justify-center bg-slate-100 px-4 py-10">
-      <div className="w-full max-w-lg rounded-2xl border border-slate-200 bg-white p-6 shadow-xl sm:p-9">
-        <div className="mb-8 text-center">
+    <main className="flex min-h-screen items-center justify-center bg-gray-100 px-4 py-4">
+      <div className="w-full max-w-2xl rounded-2xl border border-slate-200 bg-white p-5 shadow-xl sm:p-6">
+        <div className="mb-5 text-center">
           <h1 className="text-3xl font-bold text-slate-900">
             Create Account
           </h1>
@@ -125,6 +125,7 @@ export default function SignupPage() {
         </div>
 
         <form onSubmit={handleSignup}>
+          <div className="grid grid-cols-1 gap-x-5 gap-y-2 sm:grid-cols-2">
           <div>
             <label htmlFor="fullName" style={labelStyle}>
               Full Name
@@ -210,10 +211,11 @@ export default function SignupPage() {
             )}
           </div>
 
+          </div>
           <button
             type="submit"
             disabled={loading || loadingGroups || groups.length === 0}
-            className="mt-8 w-full rounded-lg bg-emerald-700 px-5 py-3.5 text-base font-semibold text-white shadow-sm transition hover:bg-emerald-800 disabled:cursor-not-allowed disabled:opacity-50"
+            className="mt-5 w-full rounded-lg bg-emerald-700 px-5 py-3.5 text-base font-semibold text-white shadow-sm transition hover:bg-emerald-800 disabled:cursor-not-allowed disabled:opacity-50"
           >
             {loading ? "Creating Account..." : "Create My Account"}
           </button>
@@ -228,7 +230,7 @@ export default function SignupPage() {
           </div>
         )}
 
-        <p className="mt-7 text-center text-xs leading-5 text-slate-500">
+        <p className="mt-4 text-center text-xs leading-5 text-slate-500">
           Your registration will be reviewed by the Chair before your membership
           is activated.
         </p>
@@ -236,3 +238,7 @@ export default function SignupPage() {
     </main>
   );
 }
+
+
+
+

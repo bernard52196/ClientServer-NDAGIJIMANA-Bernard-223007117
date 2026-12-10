@@ -1,6 +1,7 @@
 
 "use client";
 import StudentIdentification from "@/components/StudentIdentification";
+import Sidebar from "@/components/Sidebar";
 import CommunityLoading from "@/components/CommunityLoading";
 import { useCallback, useEffect, useState, type FormEvent } from "react";
 import Link from "next/link";
@@ -151,43 +152,10 @@ export default function SavingsPage() {
   return (
     <main className="min-h-screen dashboard-photo-bg text-slate-800">
       <div className="flex min-h-screen">
-
-        {/* Sidebar */}
-        <aside className="hidden w-64 bg-slate-900 p-6 text-white md:block">
-          <h1 className="mb-10 text-xl font-bold">
-            Community<span className="text-emerald-400">Save</span>
-          </h1>
-
-          <nav className="space-y-5">
-            <Link
-              href="/"
-              className="block rounded-lg px-4 py-3 text-slate-300 hover:bg-slate-700"
-            >
-              ▦ Dashboard
-            </Link>
-
-            <Link
-              href="/members"
-              className="block rounded-lg px-4 py-3 text-slate-300 hover:bg-slate-700"
-            >
-              👥 Members
-            </Link>
-
-            <p className="rounded-lg bg-emerald-600 px-4 py-3">
-              💰 Savings
-            </p>
-
-            <Link
-              href="/loans"
-              className="block rounded-lg px-4 py-3 text-slate-300 hover:bg-slate-700"
-            >
-              💳 Loans
-            </Link>
-          </nav>
-        </aside>
+        <Sidebar />
 
         {/* Main Content */}
-        <section className="flex-1 p-5 md:p-8">  
+        <section className="flex-1 p-5 pb-28 md:ml-64 md:p-8 md:pb-28">  
          
          
 

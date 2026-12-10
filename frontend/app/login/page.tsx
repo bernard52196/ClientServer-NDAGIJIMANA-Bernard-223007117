@@ -78,7 +78,7 @@ export default function LoginPage() {
           return;
         }
 
-        router.push("/");
+        router.push("/dashboard");
         router.refresh();
       } else {
         const { data, error } = await supabase.auth.signUp({
@@ -116,14 +116,14 @@ export default function LoginPage() {
   }
 
   const inputStyle =
-    "w-full rounded-lg border-2 border-gray-300 bg-white px-4 py-3 text-base text-gray-900 placeholder:text-gray-500 outline-none transition focus:border-green-600 focus:ring-2 focus:ring-green-100";
+    "w-full rounded-lg border-2 border-gray-300 bg-white px-4 py-2.5 text-base text-gray-900 placeholder:text-gray-500 outline-none transition focus:border-green-600 focus:ring-2 focus:ring-green-100";
 
   return (
-    <main className="min-h-screen flex items-center justify-center bg-gray-100 px-4 py-8">
-      <div className="w-full max-w-md rounded-2xl bg-white p-6 shadow-xl sm:p-8">
+    <main className="min-h-screen flex items-center justify-center bg-gray-100 px-4 py-4">
+      <div className="w-full max-w-md rounded-2xl bg-white p-5 shadow-xl sm:p-6">
 
         {/* Branding */}
-        <div className="mb-8 text-center">
+        <div className="mb-5 text-center">
           <div className="mx-auto mb-3 flex h-16 w-16 items-center justify-center rounded-full bg-green-100 text-3xl">
             💰
           </div>
@@ -329,7 +329,7 @@ export default function LoginPage() {
           <button
             type="submit"
             disabled={loading || (mode === "signup" && (loadingGroups || groups.length === 0))}
-            className="w-full rounded-lg bg-green-700 py-3.5 font-bold text-white shadow-sm transition hover:bg-green-800 focus:ring-2 focus:ring-green-500 focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+            className="w-full rounded-lg bg-green-700 py-3 font-bold text-white shadow-sm transition hover:bg-green-800 focus:ring-2 focus:ring-green-500 focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
           >
             {loading
               ? "Please wait..."
@@ -382,3 +382,4 @@ export default function LoginPage() {
     </main>
   );
 }
+

@@ -1,13 +1,11 @@
 export default function StudentIdentification() {
   return (
-    <div className="mb-6 flex flex-col gap-1 rounded-lg border border-emerald-200 bg-emerald-50 px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
-      <p className="text-sm font-semibold text-slate-800">
-        REG NUMBER: <span className="text-emerald-800">223007117</span>
-      </p>
-
-      <p className="text-sm font-semibold text-slate-800">
-        NAME: <span className="text-emerald-800">NDAGIJIMANA Bernard</span>
-      </p>
-    </div>
+    <footer className="fixed bottom-0 left-0 right-0 z-40 border-t border-slate-300 bg-white px-4 py-3 shadow-lg md:left-64">
+      <div className="flex flex-col items-center justify-center gap-1 text-center">
+        <p className="text-sm font-extrabold text-slate-900">Developed by Bernard Ndagijimana</p>
+        <p className="text-xs font-bold text-slate-700">Registration Number: 223007117</p>
+        <p className="text-xs font-bold text-slate-700">(c) 2026 CommunitySave. All rights reserved.</p>
+      </div>
+    </footer>
   );
 }

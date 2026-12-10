@@ -1,6 +1,7 @@
-﻿
+
 "use client";
 import StudentIdentification from "@/components/StudentIdentification";
+import Sidebar from "@/components/Sidebar";
 import CommunityLoading from "@/components/CommunityLoading";
 import { useCallback, useEffect, useState, type FormEvent } from "react";
 import { apiGet, apiPost, apiPatch, apiDelete } from "@/lib/api";
@@ -185,7 +186,8 @@ export default function GroupsPage() {
   }
 
   return (
-    <div className="min-h-screen dashboard-photo-bg p-6 text-slate-800 md:p-10">
+    <div className="min-h-screen dashboard-photo-bg p-6 pb-28 text-slate-800 md:ml-64 md:p-10 md:pb-28">
+      <Sidebar />
       <header className="mb-8 flex flex-wrap items-center justify-between gap-4">
          
         <div>
