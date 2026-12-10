@@ -110,8 +110,8 @@ export default function SignupPage() {
   };
 
   return (
-    <main className="flex min-h-screen items-center justify-center bg-gray-100 px-4 py-4">
-      <div className="w-full max-w-2xl rounded-2xl border border-slate-200 bg-white p-5 shadow-xl sm:p-6">
+    <main className="relative isolate flex min-h-screen items-center justify-center overflow-hidden bg-gradient-to-br from-green-50 via-white to-blue-50 px-4 py-4"><div className="pointer-events-none absolute inset-0 -z-10 bg-[url('/communitysave-hero.png')] bg-contain bg-center bg-no-repeat opacity-20" />
+      <div className="relative z-10 w-full max-w-2xl rounded-2xl border border-white/80 bg-white/95 p-5 shadow-2xl backdrop-blur-sm sm:p-6">
         <div className="mb-5 text-center">
           <h1 className="text-3xl font-bold text-slate-900">
             Create Account

@@ -1,9 +1,9 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center bg-gray-100 px-4 py-8">
-      <div className="w-full max-w-md rounded-2xl bg-white p-6 text-center shadow-xl sm:p-8">
+    <main className="relative isolate flex min-h-screen flex-col items-center justify-center overflow-hidden bg-gradient-to-br from-green-50 via-white to-blue-50 px-4 py-8"><div className="pointer-events-none absolute inset-0 -z-10 bg-[url('/communitysave-hero.png')] bg-contain bg-center bg-no-repeat opacity-25" />
+      <div className="relative z-10 w-full max-w-md rounded-2xl border border-white/80 bg-white/95 p-6 text-center shadow-2xl backdrop-blur-sm sm:p-8">
         <div className="mx-auto mb-3 flex h-16 w-16 items-center justify-center rounded-full bg-green-100 text-3xl">
           💰
         </div>
