@@ -94,5 +94,5 @@ This project is developed for educational and learning purposes.
 
 | No. | Email | Password | Role |
 |---|---|---|---|
-| 1 | ndagijimanabernard11@gmail.com |NBernard@3000%  | Chair |
-| 2 | ndagijimanabernard@gmail.com | NBernard@3000% | Member |
+| 1 | ndagijimanabernard11@gmail.com |NBernard@3000%  | member |
+| 2 | ndagijimanabernard@gmail.com | NBernard@3000% |  Chair |
