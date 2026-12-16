@@ -89,3 +89,10 @@ GitHub: https://github.com/bernard52196/ClientServer-NDAGIJIMANA-Bernard-2230071
 ## 9. License
 
 This project is developed for educational and learning purposes.
+
+ ## 10.Test User Accounts
+
+| No. | Email | Password | Role |
+|---|---|---|---|
+| 1 | ndagijimanabernard11@gmail.com |NBernard@3000%  | Chair |
+| 2 | ndagijimanabernard@gmail.com | NBernard@3000% | Member |
